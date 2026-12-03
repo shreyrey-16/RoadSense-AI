@@ -1,0 +1,1 @@
+Place optional project screenshots here. Avoid committing large datasets or model weights.
